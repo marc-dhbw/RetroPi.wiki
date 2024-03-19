@@ -18,10 +18,6 @@ The you should get the newest updates for the installed applications with the co
 
 If you want to control the Pi remotely you have to enable ssh on the pi, you can again do it in the commandline or in the gui.
 
-* connect to wifi (`sudo raspi-conifg` or gui)
-* `sudo apt update; sudo apt upgrade`
-* [enable ssh on raspi (raspi-config)]
-
 ## 3. Installation of the Matrix repo
     curl https://raw.githubusercontent.com/adafruit/Raspberry-Pi-Installer-Scripts/main/rgb-matrix.sh >rgb-matrix.sh
     sudo bash rgb-matrix.sh
