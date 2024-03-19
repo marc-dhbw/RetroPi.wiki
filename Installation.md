@@ -18,7 +18,7 @@ The you should get the newest updates for the installed applications with the co
 
 If you want to control the Pi remotely you have to enable ssh on the pi, you can again do it in the commandline or in the gui.
 
-## 3. Installation of the Matrix repo
+## 3. Installation of the Matrix repository
 
 To get the Matrix repository you have to paste this command into the commandline, this gets the installation-scripts, which are executed afterwards.
 
@@ -38,3 +38,7 @@ Do you want Quality or Sound? - 1
 Then you are asked, if your answers were right. - y
 
 After the installation you are asked if you want to reboot right away.
+
+## 4. Installation of the games in this repository
+
+## 5. Add our games to autostart
