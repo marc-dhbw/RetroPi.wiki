@@ -1,4 +1,5 @@
 ## 1. Installation of Raspi OS Legacy 64 bit - !Bullseye!
+
 Download the Raspberry Pi Imager to install and format the SD-card.
 
 For the OS you have to go to Raspberry Pi OS and search for the Legacy 64 bit with the Bullseye version.
@@ -7,12 +8,16 @@ Then pick the SD-card you want to format.
 
 Before you hit write, you should adjust the extended options and configure retropie as hostname and as name, pick a password and adjust the Language settings.
 
-* retropie - as hostname
-* retropie - as name
-* raspberry - als Passwort
-* Language settings - Europa/Berlin - de
 
 ## 2. First boot might take a while
+
+After the boot you have to connect to the wifi, you can do it in the commandline `sudo raspi-conifg` or in the gui.
+
+The you should get the newest updates for the installed applications with the command
+`sudo apt update; sudo apt upgrade`
+
+If you want to control the Pi remotely you have to enable ssh on the pi, you can again do it in the commandline or in the gui.
+
 * connect to wifi (`sudo raspi-conifg` or gui)
 * `sudo apt update; sudo apt upgrade`
 * [enable ssh on raspi (raspi-config)]
