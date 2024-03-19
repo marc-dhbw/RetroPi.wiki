@@ -6,7 +6,7 @@
 
 ## First boot might take a while
 * connect to wifi (sudo raspi-conifg or gui)
-    sudo apt update; sudo apt upgrade
+`sudo apt update; sudo apt upgrade`
 * [enable ssh on raspi (raspi-config)]
 
 ## Installation of the Matrix repo
