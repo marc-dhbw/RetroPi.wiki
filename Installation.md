@@ -1,4 +1,9 @@
 ## 1. Installation of Raspi OS Legacy 64 bit - !Bullseye!
+Download the Raspberry Pi Imager to install and format the SD-card.
+For the OS you have to go to Raspberry Pi OS and search for the Legacy 64 bit with the Bullseye version.
+Then pick the SD-card you want to format.
+Before you hit write, you should adjust the extended options and configure retropie as hostname and as name, pick a password and adjust the Language settings.
+
 * retropie - as hostname
 * retropie - as name
 * raspberry - als Passwort
