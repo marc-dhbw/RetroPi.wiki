@@ -5,9 +5,9 @@
 * Language settings - Europa/Berlin - de
 
 ## First boot might take a while
-    - connect to wifi (sudo raspi-conifg or gui)
+* connect to wifi (sudo raspi-conifg or gui)
     sudo apt update; sudo apt upgrade
-    - [enable ssh on raspi (raspi-config)]
+* [enable ssh on raspi (raspi-config)]
 
 ## Installation of the Matrix repo
     curl https://raw.githubusercontent.com/adafruit/Raspberry-Pi-Installer-Scripts/main/rgb-matrix.sh >rgb-matrix.sh
