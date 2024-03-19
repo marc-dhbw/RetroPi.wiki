@@ -22,8 +22,8 @@ If you want to control the Pi remotely you have to enable ssh on the pi, you can
 
 To get the Matrix repository you have to paste this command into the commandline, this gets the installation-scripts, which are executed afterwards.
 
-`curl https://raw.githubusercontent.com/adafruit/Raspberry-Pi-Installer-Scripts/main/rgb-matrix.sh >rgb-matrix.sh`
-`sudo bash rgb-matrix.sh`
+    curl https://raw.githubusercontent.com/adafruit/Raspberry-Pi-Installer-Scripts/main/rgb-matrix.sh >rgb-matrix.sh
+    sudo bash rgb-matrix.sh
 
 Then you are getting questions asked, which you have to answer, according to your device
 
