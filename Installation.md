@@ -25,9 +25,15 @@ To get the Matrix repository you have to paste this command into the commandline
     sudo bash rgb-matrix.sh
 
 Then you are getting questions asked, which you have to answer, according to your device
+
 Do you want to install the the Matrix drivers? - y
+
 Which hardware do you have? - 2
+
 Do you want to install the additional module? - y
+
 Do you want Quality or Sound? - 1
+
 Then you are asked, if your answers were right. - y
+
 After the installation you are asked if you want to reboot right away.
