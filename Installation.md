@@ -19,12 +19,15 @@ The you should get the newest updates for the installed applications with the co
 If you want to control the Pi remotely you have to enable ssh on the pi, you can again do it in the commandline or in the gui.
 
 ## 3. Installation of the Matrix repo
+
+To get the Matrix repository you have to paste this command into the commandline, this gets the installation-scripts, which are executed afterwards.
     curl https://raw.githubusercontent.com/adafruit/Raspberry-Pi-Installer-Scripts/main/rgb-matrix.sh >rgb-matrix.sh
     sudo bash rgb-matrix.sh
-* Inputs: **y - 2 - y - 1 - y**
-* INSTALLATION: y
-* which hardware: 2
-* additional module: y
-* Quality or sound: 1
-* Are your setting right: y
-* After installation it asks to reboot: y
+
+Then you are getting questions asked, which you have to answer, according to your device
+Do you want to install the the Matrix drivers? - y
+Which hardware do you have? - 2
+Do you want to install the additional module? - y
+Do you want Quality or Sound? - 1
+Then you are asked, if your answers were right. - y
+After the installation you are asked if you want to reboot right away.
