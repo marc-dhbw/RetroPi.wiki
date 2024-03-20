@@ -39,6 +39,8 @@ Then you are asked, if your answers were right. - y
 
 After the installation you are asked if you want to reboot right away.
 
-## 4. Installation of the games in this repository
+## 4. The blacklist of the soundmodule
 
-## 5. Add our games to autostart
+## 5. Installation of the games in this repository
+
+## 6. Add our games to autostart
