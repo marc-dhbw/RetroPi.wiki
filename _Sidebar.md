@@ -1,1 +1,2 @@
 ## [**Installation**](https://github.com/INF2023AI-Python/RetroPi/wiki/Installation)
+## [**How to play**](https://github.com/INF2023AI-Python/RetroPi/wiki/How-to-play)
