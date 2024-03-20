@@ -1,1 +1,1 @@
-Installation
+[Installation](https://github.com/INF2023AI-Python/RetroPi/wiki/Installation)
