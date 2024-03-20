@@ -7,7 +7,7 @@ For the game selection you can move around with the joystick and you can start a
 The game you are "hovering" on is displayed colored, and the rest is in diffrent shades of gray.
 
 
-Games:
+Games in order:
 
 Pong - Snake - TikTakToe
 
