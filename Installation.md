@@ -47,4 +47,12 @@ Switch off on-board sound (`dtparam=audio=off` in `/boot/config.txt` with `sudo 
 
 For the Installation of our game repo you have to go into the terminal and enter `git clone https://github.com/INF2023AI-Python/RetroPi/tree/main`, which clones our repo onto the Pi.
 
-## 6. Add our games to autostart
+## 6. Scoreboard integration
+
+For the scoreboard integration you have to move to our folder in the terminal and enter `sudo chmod +666 score.json`. Without this our games are not abled to work
+
+## 7. Add our games to autostart
+
+To add RetroPi to the autostart, you just have to `sudo nano /etc/rc.local` and add `bash /home/retropie/RetroPi/autostart.sh &` in front of the `exit 0`
+
+After a reboot the Pi is set up to always run RetroPi on startup.
