@@ -41,7 +41,7 @@ After the installation you are asked if you want to reboot right away.
 
 ## 4. The blacklist of the soundmodule
 
-Switch off on-board sound (`dtparam=audio=off` in `/boot/config.txt` with sudo nano `/boot/config.txt`). External USB sound adapters work, and are much better quality anyway, so that is recommended if you happen to need sound.
+Switch off on-board sound (`dtparam=audio=off` in `/boot/config.txt` with `sudo nano /boot/config.txt`). External USB sound adapters work, and are much better quality anyway, so that is recommended if you happen to need sound.
 
 ## 5. Installation of the games in this repository
 
