@@ -41,8 +41,10 @@ After the installation you are asked if you want to reboot right away.
 
 ## 4. The blacklist of the soundmodule
 
-Switch off on-board sound (`dtparam=audio=off` in `/boot/config.txt`). External USB sound adapters work, and are much better quality anyway, so that is recommended if you happen to need sound.
+Switch off on-board sound (`dtparam=audio=off` in `/boot/config.txt` with sudo nano `/boot/config.txt`). External USB sound adapters work, and are much better quality anyway, so that is recommended if you happen to need sound.
 
 ## 5. Installation of the games in this repository
+
+For the Installation of our game repo you have to go into the terminal and enter `git clone https://github.com/INF2023AI-Python/RetroPi/tree/main`, which clones our repo onto the Pi.
 
 ## 6. Add our games to autostart
