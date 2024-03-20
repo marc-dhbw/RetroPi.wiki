@@ -41,6 +41,8 @@ After the installation you are asked if you want to reboot right away.
 
 ## 4. The blacklist of the soundmodule
 
+Switch off on-board sound (`dtparam=audio=off` in `/boot/config.txt`). External USB sound adapters work, and are much better quality anyway, so that is recommended if you happen to need sound.
+
 ## 5. Installation of the games in this repository
 
 ## 6. Add our games to autostart
