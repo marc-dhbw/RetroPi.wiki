@@ -1,5 +1,7 @@
 For the hardware you need a raspberry pi connected to a 32x32 matrix.
 
+![Matrix_small](https://github.com/INF2023AI-Python/RetroPi/assets/155064927/b416a894-d0d5-4124-a014-c2b5be3174fd)
+
 The Raspberry Pi 3 works best for the matrix, cause faster raspberrys will cause flickering on the matrix.
 
 For the controller you can pick a normal game controller or build one by your own, but you have to adjust the the x and y axis, as well as the buttons.
