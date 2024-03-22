@@ -43,7 +43,7 @@ After the installation you are asked if you want to reboot right away.
 
 Switch off on-board sound (`dtparam=audio=off` in `/boot/config.txt` with `sudo nano /boot/config.txt`). External USB sound adapters work, and are much better quality anyway, so that is recommended if you happen to need sound.
 
-For improved quality you have to add `isolcpus=3` at the end of the `/boot/config.txt`.
+For improved quality you have to add `isolcpus=3` at the end of the line of `/boot/cmdline.txt` with sudo nano `/boot/cmdline.txt` (needs to be in the same as the other arguments, no newline). This will use the last core only to refresh the display then, but it also means, that no other process can utilize it then.
 
 ## 5. Installation of the games in this repository
 
