@@ -4,6 +4,7 @@ This is a overview to test the hardware. If a button is pressed, it is highlight
 # Scoreboard
 In the scoreboard you can see the top 5 of the game you select. To get out, you have to press the quit button.
 |Pong|Snake|
+|-|-|
 |Space Invaders| Endless Runner|
 
 # Shutdown
