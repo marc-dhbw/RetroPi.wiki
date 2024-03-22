@@ -11,4 +11,4 @@ This game is multiplayer, so you need 2 player to play it. You move the field wi
 In Space Invader you have to defend your base against mobs, which attack you and the base. In front of your base are 3 rocks, which can help you to defend. You control the ship in front of the base with the joystick and you are able to shoot with the space button. If you hit a mob with the bullet, it gets damage. Your target is to destroy the whole wave and gain points. You gain more points for killed mobs, when you are in a higher wave.
 
 # Endlessrunner
-In our endlessrunner you control a player, which changes gravity if you hit the space button, which is the way to dodge obstacles. You gain points, as long as you are alive.
+In our endlessrunner you control a player, which changes gravity if you move the joystick up and down or hit the space button, which is the way to dodge obstacles. You gain points, as long as you are alive.
