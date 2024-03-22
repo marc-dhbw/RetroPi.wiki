@@ -13,7 +13,7 @@ Navigate your snake across the 32 x 32 grid, devouring food to grow longer while
 
 ### 2 Player Tic-Tac-Toe: 
 ---
-Face off against a friend in a classic game of Tic-Tac-Toe on the RetroPi's compact display. Take turns placing Xs and Os on the grid, aiming to get three in a row vertically, horizontally, or diagonally before your opponent does.
+Face off against a friend in a classic game of Tic-Tac-Toe on the RetroPi's compact display. Take turns placing Os and Xs on the grid, aiming to get three in a row vertically, horizontally, or diagonally before your opponent does.
 
 ### Space Invader: 
 ---
