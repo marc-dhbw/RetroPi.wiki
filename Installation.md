@@ -45,7 +45,7 @@ Switch off on-board sound (`dtparam=audio=off` in `/boot/config.txt` with `sudo 
 
 ## 5. Installation of the games in this repository
 
-For the Installation of our game repo you have to go into the terminal and enter `git clone git@github.com:INF2023AI-Python/RetroPi.git`, which clones our repo onto the Pi.
+For the Installation of our game repo you have to go into the terminal and enter `git clone https://github.com/INF2023AI-Python/RetroPi.git`, which clones our repo onto the Pi.
 
 ## 6. Scoreboard integration
 
