@@ -12,7 +12,7 @@ In our project we have a raspberry 3b+ with a 32x32 matrix and a joystick with 4
 
 The top button is unused.
 
-The left button instantly quits out of the game you are in and sends you to the select game screen.
+The left button instantly quits out of the game you are in and sends you the exit screen.
 
 The right button is the Enter button.
 
