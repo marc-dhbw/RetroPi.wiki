@@ -9,7 +9,7 @@ The game you are "hovering" on is displayed colored, and the rest is in diffrent
 
 Games in order:
 |a|b|c|
-|----|-----|----------|
+|:----:|:-----:|:----------:|
 | Pong | Snake | TikTakToe |
 | Spaceinvader | Logo | Endlessrunner |
 | Buttontest | Scoreboard | Shutdown |
