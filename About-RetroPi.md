@@ -1,6 +1,3 @@
-# About RetroPi
----
-
 In addition to offering original Python-based games tailored for retro gaming enthusiasts, RetroPi focuses solely on providing a unique gaming experience. These original games are optimized to run on a 32 x 32 matrix display, delivering a nostalgic and immersive gaming experience reminiscent of retro handheld consoles.
 
 ### Singleplayer Pong:
