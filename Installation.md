@@ -55,6 +55,6 @@ For the scoreboard integration you have to move to the RetroPi folder in the ter
 
 ## 7. Add our games to autostart
 
-To add RetroPi to the autostart, you just have to `sudo nano /etc/rc.local` and add `bash /home/retropie/RetroPi/autostart.sh &` in front of the `exit 0`
+To add RetroPi to the autostart, you just have to `sudo nano /etc/rc.local` and add `sudo bash /home/retropie/RetroPi/autostart.sh &` in front of the `exit 0`
 
 After a reboot the Pi is set up to always run RetroPi on startup.
