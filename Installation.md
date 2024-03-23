@@ -51,7 +51,7 @@ For the Installation of our game repo you have to go into the terminal and enter
 
 ## 6. Scoreboard integration
 
-For the scoreboard integration you have to move to the RetroPi folder in the terminal and enter `sudo chmod +666 score.json`. Without this, our games are not abled to work.
+For the scoreboard integration you have to move to the RetroPi folder in the terminal and enter `sudo chmod +666 score.json`. Without this, our games are not abled to work. If there is an update you have to execute this command again, otherwise the programm will crash trying to write into the score file.
 
 ## 7. Add our games to autostart
 
